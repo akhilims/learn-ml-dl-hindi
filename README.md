@@ -9,7 +9,7 @@ Technical शब्द English में ही रखे हैं (जैस�
 
 ## 🎬 Playlist
 
-**YouTube playlist:** *Akhilesh Kumar* channel पर, जल्द आ रही है (link यहाँ जुड़ेगा).
+**YouTube playlist:** [Learn ML and DL in Hindi with Notes](https://www.youtube.com/playlist?list=PLHbct3qDT2Bs) (AKTU B.Tech: Machine Learning BCS055, Deep Learning BAI701). Videos जल्द आ रहे हैं.
 Playlist का title और description: [`youtube/PLAYLIST.md`](youtube/PLAYLIST.md).
 
 इसी क्रम में पढ़ें या देखें. हर lesson पिछले वाले पर बना है.
