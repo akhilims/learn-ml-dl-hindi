@@ -23,7 +23,7 @@ Notes PDF में हर line English और हिंदी दोनों �
 | 1.5 | History of Machine Learning | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%201/Lesson%201.5%20-%20History%20of%20Machine%20Learning%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=gE-F3w4gy50) |
 | 1.6 | Machine Learning Approaches | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%201/Lesson%201.6%20-%20Seven%20Approaches%20of%20Machine%20Learning%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=SYKKeM2jTBY) |
 | 1.7 | Issues in Machine Learning | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%201/Lesson%201.7%20-%20Issues%20in%20Machine%20Learning%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=cgfALoMzxhw) |
-| 1.8 | Data Science vs Machine Learning | ⏳ | ⏳ |
+| 1.8 | Data Science vs Machine Learning | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%201/Lesson%201.8%20-%20Data%20Science%20vs%20Machine%20Learning%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=OfV9F8baEeg) |
 
 इसी क्रम में पढ़ें या देखें. हर lesson पिछले वाले पर बना है.
 ⏳ = जल्द आ रहा है.
