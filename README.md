@@ -2,7 +2,6 @@
 
 आसान हिंदी में Machine Learning (ML) और Deep Learning (DL) के notes. हर topic में:
 - सरल भाषा में समझ, रोज़ की ज़िंदगी के उदाहरण के साथ
-- एक छोटा Python example जो आप खुद चला सकें
 - आख़िर में 3-4 सवाल, ताकि पता चले कि बात समझ आई
 
 Technical शब्द English में ही रखे हैं (जैसे *model*, *training*, *loss*), क्योंकि नौकरी और docs में यही शब्द चलते हैं.
@@ -11,6 +10,21 @@ Technical शब्द English में ही रखे हैं (जैस�
 
 **YouTube playlist:** [Learn ML and DL in Hindi with Notes](https://www.youtube.com/playlist?list=PLHbct3qDT2Bs) (AKTU B.Tech: Machine Learning BCS055, Deep Learning BAI701). Videos जल्द आ रहे हैं.
 Playlist का title और description: [`youtube/PLAYLIST.md`](youtube/PLAYLIST.md).
+
+### AKTU Machine Learning Techniques (BCS055), Unit 1
+
+Notes PDF में हर line English और हिंदी दोनों में है.
+
+| Lesson | Topic | Notes | Video |
+|---|---|---|---|
+| 1.1 | What is Learning | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%201/Lesson%201.1%20-%20What%20is%20Learning%20Notes.pdf) | ⏳ |
+| 1.2 | Types of Learning | ⏳ | ⏳ |
+| 1.3 | Well Defined Learning Problems | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%201/Lesson%201.3%20-%20Well%20Defined%20Learning%20Problems%20Notes.pdf) | ⏳ |
+| 1.4 | Designing a Learning System | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%201/Lesson%201.4%20-%20Designing%20a%20Learning%20System%20Notes.pdf) | ⏳ |
+| 1.5 | History of Machine Learning | ⏳ | ⏳ |
+| 1.6 | Machine Learning Approaches | ⏳ | ⏳ |
+| 1.7 | Issues in Machine Learning | ⏳ | ⏳ |
+| 1.8 | Data Science vs Machine Learning | ⏳ | ⏳ |
 
 इसी क्रम में पढ़ें या देखें. हर lesson पिछले वाले पर बना है.
 ✅ = notes तैयार, ⏳ = जल्द आ रहा है.
@@ -51,23 +65,22 @@ Playlist का title और description: [`youtube/PLAYLIST.md`](youtube/PLAYLI
 
 ## Cover images
 
-हर lesson का cover (1280x720, YouTube thumbnail size) `covers/` में है. बदलने के लिए `tools/make_covers.py` में title बदलें और `python tools/make_covers.py` चलाएँ.
+हर lesson का cover (1280x720, YouTube thumbnail size) `covers/` में है.
 
 ![Playlist cover](covers/00_playlist.png)
 
 ## कैसे इस्तेमाल करें
 
 1. ऊपर की playlist में lesson 1 से शुरू करें.
-2. हर lesson का notes पढ़ें, फिर उसका Python example चलाएँ.
-3. Examples चलाने के लिए: Python 3.10+ install करें, फिर `pip install numpy pandas scikit-learn matplotlib`. Deep Learning वाले lessons के लिए `pip install torch` भी.
+2. हर lesson का video देखें, फिर उसका notes PDF पढ़ें.
 
 ## Folder
 
 ```
-notes/      हर lesson की notes (Markdown)
-examples/   हर lesson का Python code
+notes/      हर lesson की notes (PDF, English + हिंदी)
+covers/     cover images
 ```
 
 ## License
 
-Notes और code सीखने-सिखाने के लिए free हैं. इस्तेमाल करें, बाँटें, बस इस repo का link दे दें.
+Notes सीखने-सिखाने के लिए free हैं. इस्तेमाल करें, बाँटें, बस इस repo का link दे दें.
