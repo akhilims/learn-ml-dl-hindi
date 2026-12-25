@@ -9,7 +9,8 @@ Technical शब्द English में ही रखे हैं (जैस�
 
 ## 🎬 Playlist
 
-**YouTube playlist:** जल्द आ रही है (link यहाँ जुड़ेगा).
+**YouTube playlist:** *Akhilesh Kumar* channel पर, जल्द आ रही है (link यहाँ जुड़ेगा).
+Playlist का title और description: [`youtube/PLAYLIST.md`](youtube/PLAYLIST.md).
 
 इसी क्रम में पढ़ें या देखें. हर lesson पिछले वाले पर बना है.
 ✅ = notes तैयार, ⏳ = जल्द आ रहा है.
