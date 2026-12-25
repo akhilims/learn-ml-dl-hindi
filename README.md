@@ -25,12 +25,6 @@ Notes PDF में हर line English और हिंदी दोनों �
 | 1.7 | Issues in Machine Learning | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%201/Lesson%201.7%20-%20Issues%20in%20Machine%20Learning%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=cgfALoMzxhw) |
 | 1.8 | Data Science vs Machine Learning | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%201/Lesson%201.8%20-%20Data%20Science%20vs%20Machine%20Learning%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=OfV9F8baEeg) |
 
-### AKTU Machine Learning Techniques (BCS055), Unit 2
-
-| Lesson | Topic | Notes | Video |
-|---|---|---|---|
-| 2.1 | Linear Regression | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.1%20-%20Linear%20Regression%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=pmMU5jQPyBM) |
-
 ### Questions with Answers, all 5 units
 
 हर unit के ज़रूरी सवाल, पूरे answers, diagrams और हल किए हुए numbers के साथ.
