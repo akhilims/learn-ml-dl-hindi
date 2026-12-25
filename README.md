@@ -33,6 +33,7 @@ Notes PDF में हर line English और हिंदी दोनों �
 | 2.1 Part 2 | Assumptions of OLS Regression | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.1%20Part%202%20-%20Assumptions%20of%20OLS%20Regression%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=TURjwixPFZ4) |
 | 2.2 Part 1 | Logistic Regression | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.2%20Part%201%20-%20Logistic%20Regression%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=CemVenyFDio) |
 | 2.2 Part 2 | Odds Ratio, Logit and Assumptions | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.2%20Part%202%20-%20Odds%20Ratio%2C%20Logit%20and%20Assumptions%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=HFVQQRzmoNo) |
+| 2.2 Part 3 | Derivation and Types of Logistic Regression | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.2%20Part%203%20-%20Derivation%20and%20Types%20of%20Logistic%20Regression%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=bTEYX20ok5k) |
 
 ### Questions with Answers, all 5 units
 
