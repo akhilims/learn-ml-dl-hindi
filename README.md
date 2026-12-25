@@ -49,6 +49,12 @@ Playlist का title और description: [`youtube/PLAYLIST.md`](youtube/PLAYLI
 | 18 | Transformer और Attention | ⏳ | ⏳ |
 | 19 | LLM (जैसे chatbots) कैसे काम करते हैं | ⏳ | ⏳ |
 
+## Cover images
+
+हर lesson का cover (1280x720, YouTube thumbnail size) `covers/` में है. बदलने के लिए `tools/make_covers.py` में title बदलें और `python tools/make_covers.py` चलाएँ.
+
+![Playlist cover](covers/00_playlist.png)
+
 ## कैसे इस्तेमाल करें
 
 1. ऊपर की playlist में lesson 1 से शुरू करें.
