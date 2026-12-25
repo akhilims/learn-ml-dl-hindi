@@ -25,6 +25,18 @@ Notes PDF में हर line English और हिंदी दोनों �
 | 1.7 | Issues in Machine Learning | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%201/Lesson%201.7%20-%20Issues%20in%20Machine%20Learning%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=cgfALoMzxhw) |
 | 1.8 | Data Science vs Machine Learning | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%201/Lesson%201.8%20-%20Data%20Science%20vs%20Machine%20Learning%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=OfV9F8baEeg) |
 
+### Questions with Answers, all 5 units
+
+हर unit के ज़रूरी सवाल, पूरे answers, diagrams और हल किए हुए numbers के साथ.
+
+| Unit | Topics | PDF |
+|---|---|---|
+| 1 | Introduction to Machine Learning | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%201/Unit%201%20-%20Questions%20with%20Answers.pdf) |
+| 2 | Regression, Bayesian Learning and SVM | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Unit%202%20-%20Questions%20with%20Answers.pdf) |
+| 3 | Decision Trees and Instance-Based Learning | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%203/Unit%203%20-%20Questions%20with%20Answers.pdf) |
+| 4 | Neural Networks and Deep Learning | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%204/Unit%204%20-%20Questions%20with%20Answers.pdf) |
+| 5 | Reinforcement Learning and Genetic Algorithms | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%205/Unit%205%20-%20Questions%20with%20Answers.pdf) |
+
 इसी क्रम में पढ़ें या देखें. हर lesson पिछले वाले पर बना है.
 ⏳ = जल्द आ रहा है.
 
