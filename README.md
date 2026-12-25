@@ -30,6 +30,7 @@ Notes PDF में हर line English और हिंदी दोनों �
 | Lesson | Topic | Notes | Video |
 |---|---|---|---|
 | 2.1 | Linear Regression | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.1%20-%20Linear%20Regression%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=OnuPdex3D1M) |
+| 2.1 Part 2 | Assumptions of OLS Regression | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.1%20Part%202%20-%20Assumptions%20of%20OLS%20Regression%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=TURjwixPFZ4) |
 
 ### Questions with Answers, all 5 units
 
