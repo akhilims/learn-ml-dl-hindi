@@ -22,8 +22,8 @@ Notes PDF में हर line English और हिंदी दोनों �
 | 1.3 | Well Defined Learning Problems | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%201/Lesson%201.3%20-%20Well%20Defined%20Learning%20Problems%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=-XwQHnsAu_A) |
 | 1.4 | Designing a Learning System | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%201/Lesson%201.4%20-%20Designing%20a%20Learning%20System%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=7iXbrSzKDDM) |
 | 1.5 | History of Machine Learning | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%201/Lesson%201.5%20-%20History%20of%20Machine%20Learning%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=gE-F3w4gy50) |
-| 1.6 | Machine Learning Approaches | ⏳ | ⏳ |
-| 1.7 | Issues in Machine Learning | ⏳ | ⏳ |
+| 1.6 | Machine Learning Approaches | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%201/Lesson%201.6%20-%20Seven%20Approaches%20of%20Machine%20Learning%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=SYKKeM2jTBY) |
+| 1.7 | Issues in Machine Learning | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%201/Lesson%201.7%20-%20Issues%20in%20Machine%20Learning%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=cgfALoMzxhw) |
 | 1.8 | Data Science vs Machine Learning | ⏳ | ⏳ |
 
 इसी क्रम में पढ़ें या देखें. हर lesson पिछले वाले पर बना है.
