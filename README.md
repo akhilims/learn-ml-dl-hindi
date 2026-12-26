@@ -42,6 +42,7 @@ Notes PDF में हर line English और हिंदी दोनों �
 | 2.6 Part 1 | Support Vector Machine | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.6%20Part%201%20-%20Support%20Vector%20Machine%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=PJahmgISr3g) |
 | 2.6 Part 2 | Derivation of Support Vector Machine | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.6%20Part%202%20-%20Derivation%20of%20Support%20Vector%20Machine%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=u5gc2aGJhts) |
 | 2.6 Part 3 | Derivation of Support Vector Machine | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.6%20Part%203%20-%20Derivation%20of%20Support%20Vector%20Machine%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=13rLwDSSSKY) |
+| 2.7 | SVM Kernels | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.7%20-%20SVM%20Kernels%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=892Q7gpjVkc) |
 
 ### Questions with Answers, all 5 units
 
