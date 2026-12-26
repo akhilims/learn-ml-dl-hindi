@@ -44,6 +44,12 @@ Notes PDF में हर line English और हिंदी दोनों �
 | 2.6 Part 3 | Derivation of Support Vector Machine | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.6%20Part%203%20-%20Derivation%20of%20Support%20Vector%20Machine%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=13rLwDSSSKY) |
 | 2.7 | SVM Kernels | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.7%20-%20SVM%20Kernels%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=892Q7gpjVkc) |
 
+### AKTU Machine Learning Techniques (BCS055), Unit 3
+
+| Lesson | Topic | Notes | Video |
+|---|---|---|---|
+| 3.1 Part 1 | Decision Tree, Entropy and Information Gain | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%203/Lesson%203.1%20Part%201%20-%20Decision%20Tree%2C%20Entropy%20and%20Information%20Gain%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=kwQAjRztqqQ) |
+
 ### Questions with Answers, all 5 units
 
 हर unit के ज़रूरी सवाल, पूरे answers, diagrams और हल किए हुए numbers के साथ.
