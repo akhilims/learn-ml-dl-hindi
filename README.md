@@ -49,6 +49,7 @@ Notes PDF में हर line English और हिंदी दोनों �
 | Lesson | Topic | Notes | Video |
 |---|---|---|---|
 | 3.1 Part 1 | Decision Tree, Entropy and Information Gain | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%203/Lesson%203.1%20Part%201%20-%20Decision%20Tree%2C%20Entropy%20and%20Information%20Gain%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=kwQAjRztqqQ) |
+| 3.1 Part 2 | Gain Ratio and Gini Index | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%203/Lesson%203.1%20Part%202%20-%20Gain%20Ratio%20and%20Gini%20Index%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=9ZzlC0zM5bg) |
 
 ### Questions with Answers, all 5 units
 
