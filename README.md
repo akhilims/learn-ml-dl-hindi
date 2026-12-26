@@ -51,6 +51,7 @@ Notes PDF में हर line English और हिंदी दोनों �
 | 3.1 Part 1 | Decision Tree, Entropy and Information Gain | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%203/Lesson%203.1%20Part%201%20-%20Decision%20Tree%2C%20Entropy%20and%20Information%20Gain%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=kwQAjRztqqQ) |
 | 3.1 Part 2 | Gain Ratio and Gini Index | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%203/Lesson%203.1%20Part%202%20-%20Gain%20Ratio%20and%20Gini%20Index%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=9ZzlC0zM5bg) |
 | 3.2 Part 1 | ID3 Algorithm | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%203/Lesson%203.2%20Part%201%20-%20ID3%20Algorithm%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=olq5iyync4A) |
+| 3.2 Part 2 | Inductive Bias and Issues in Decision Tree | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%203/Lesson%203.2%20Part%202%20-%20Inductive%20Bias%20and%20Issues%20in%20Decision%20Tree%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=Ylg3pe7vy2E) |
 
 ### Questions with Answers, all 5 units
 
