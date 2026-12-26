@@ -37,6 +37,7 @@ Notes PDF में हर line English और हिंदी दोनों �
 | 2.3 Part 1 | Bayes Theorem and Maximum Likelihood | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.3%20Part%201%20-%20Bayes%20Theorem%20and%20Maximum%20Likelihood%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=jzlNuEuqjiA) |
 | 2.3 Part 2 | Concept Learning and Bayes Optimal Classifier | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.3%20Part%202%20-%20Concept%20Learning%20and%20Bayes%20Optimal%20Classifier%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=28CwTDbjt_U) |
 | 2.4 | Naive Bayes Classifier | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.4%20-%20Naive%20Bayes%20Classifier%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=GZZrXv2ogGI) |
+| 2.5 Part 1 | Bayesian Belief Networks | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.5%20Part%201%20-%20Bayesian%20Belief%20Networks%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=C0FDE_1Ib3M) |
 
 ### Questions with Answers, all 5 units
 
