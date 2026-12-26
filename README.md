@@ -30,6 +30,7 @@ Notes PDF में हर line English और हिंदी दोनों �
 | Lesson | Topic | Notes | Video |
 |---|---|---|---|
 | 2.1 | Linear Regression | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.1%20-%20Linear%20Regression%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=OnuPdex3D1M) |
+| 2.1 Part 2 | Assumptions of OLS Regression | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.1%20Part%202%20-%20Assumptions%20of%20OLS%20Regression%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=9rbSLhjZmCE) |
 | 2.2 Part 1 | Logistic Regression | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.2%20Part%201%20-%20Logistic%20Regression%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=CemVenyFDio) |
 | 2.2 Part 2 | Odds Ratio, Logit and Assumptions | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.2%20Part%202%20-%20Odds%20Ratio%2C%20Logit%20and%20Assumptions%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=HFVQQRzmoNo) |
 | 2.2 Part 3 | Derivation and Types of Logistic Regression | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.2%20Part%203%20-%20Derivation%20and%20Types%20of%20Logistic%20Regression%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=bTEYX20ok5k) |
@@ -42,7 +43,6 @@ Notes PDF में हर line English और हिंदी दोनों �
 | 2.6 Part 2 | Derivation of Support Vector Machine | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.6%20Part%202%20-%20Derivation%20of%20Support%20Vector%20Machine%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=u5gc2aGJhts) |
 | 2.6 Part 3 | Derivation of Support Vector Machine | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.6%20Part%203%20-%20Derivation%20of%20Support%20Vector%20Machine%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=13rLwDSSSKY) |
 | 2.7 | SVM Kernels | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.7%20-%20SVM%20Kernels%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=892Q7gpjVkc) |
-| 2.1 Part 2 | Assumptions of OLS Regression | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.1%20Part%202%20-%20Assumptions%20of%20OLS%20Regression%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=9rbSLhjZmCE) |
 
 ### Questions with Answers, all 5 units
 
