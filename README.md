@@ -39,6 +39,7 @@ Notes PDF में हर line English और हिंदी दोनों �
 | 2.4 | Naive Bayes Classifier | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.4%20-%20Naive%20Bayes%20Classifier%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=GZZrXv2ogGI) |
 | 2.5 Part 1 | Bayesian Belief Networks | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.5%20Part%201%20-%20Bayesian%20Belief%20Networks%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=C0FDE_1Ib3M) |
 | 2.5 Part 2 | EM Algorithm | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.5%20Part%202%20-%20EM%20Algorithm%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=Cr_AMXdlqo8) |
+| 2.6 Part 1 | Support Vector Machine | [PDF](notes/Machine%20Learning%20%28BCS055%29/Unit%202/Lesson%202.6%20Part%201%20-%20Support%20Vector%20Machine%20Notes.pdf) | [Video](https://www.youtube.com/watch?v=PJahmgISr3g) |
 
 ### Questions with Answers, all 5 units
 
