@@ -8,7 +8,7 @@ Technical शब्द English में ही रखे हैं (जैस�
 
 ## 🎬 Playlist
 
-**YouTube playlist:** [Learn ML and DL in Hindi with Notes](https://www.youtube.com/playlist?list=PLHbct3qDT2Bs) (AKTU B.Tech: Machine Learning BCS055, Deep Learning BAI701).
+**YouTube playlist:** [Learn ML and DL in Hindi with Notes](https://www.youtube.com/playlist?list=PLS6nCtXomo3A) (AKTU B.Tech: Machine Learning BCS055, Deep Learning BAI701).
 
 ### AKTU Machine Learning Techniques (BCS055), Unit 1
 
